@@ -139,7 +139,7 @@ services:
       - media_downloads_torrents:/media_downloads/torrents
 
   sabnzbd:
-    image: lscr.io/linuxserver/sabnzbd:latest@sha256:fba727f777f6b2633fcdeaea94abc85d73148f2a6b19a8158907bdd5b6e145d0
+    image: lscr.io/linuxserver/sabnzbd:latest@sha256:b41d0e9402e150fe9f913cb5a69888655df6722444a4dd9fbfe44f60c24db077
     pull_policy: ${pull_policy}
     container_name: ${sabnzbd_container_name}
     restart: ${restart}
