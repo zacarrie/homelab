@@ -285,7 +285,7 @@ services:
       - media_music:/music
 
   notifiarr:
-    image: golift/notifiarr:latest@sha256:4180afa7df046312ac1dd08574a9fd23eae0d2828c126f0113314a6b5643cc82
+    image: golift/notifiarr:latest@sha256:b1846f17213900efbb3d613905ed06e1a3ff854e9dc1080c4e1f272f3bbe2240
     pull_policy: ${pull_policy}
     container_name: ${notifiarr_container_name}
     restart: ${restart}
