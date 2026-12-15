@@ -21,7 +21,7 @@ volumes:
 
 services:
   calibreweb:
-    image: lscr.io/linuxserver/calibre-web:latest@sha256:20e584b010124c27667b8d5cbbfb74e9e673c6f43124b53c0fe2d9459ce3f4ed
+    image: lscr.io/linuxserver/calibre-web:latest@sha256:39dd1ddce2d6f680abeaa5377c734fb0c13b3632778eeca4a37e94806c5d8f3a
     pull_policy: ${pull_policy}
     container_name: ${calibreweb_container_name}
     restart: ${restart}
