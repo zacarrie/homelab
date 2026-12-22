@@ -14,7 +14,7 @@ volumes:
 
 services:
   vikunja:
-    image: vikunja/vikunja@sha256:874c871ced75d1bf5783c8ff56c31a758fdf4343183ecd6ab9c7be0bc83e7d99
+    image: vikunja/vikunja@sha256:16a1048ae97df4a591b5f58e7481445c96a1fbc66bf63c0d76533259612f200a
     pull_policy: ${pull_policy}
     container_name: ${vikunja_container_name}
     restart: ${restart}
